@@ -2,7 +2,7 @@ ZenTask - A Modern To-Do Webapp
 ZenTask is a full-featured to-do list application designed with a clean, calming aesthetic and a focus on a professional user experience. 
 It goes beyond a basic list to include features like drag-and-drop reordering, due dates, priority levels, and persistent storage.
 
-Live Demo: [Link to your live project here]
+Live Demo: [https://www.linkedin.com/posts/divyanshu-sharma-9807202b4_oasisinfobyte-oasisinfobytefamily-internship-activity-7361716975997194241-Gduy?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEuRu3AB75E8t7m6nJeN7xTh5wVY6L_KmSI]
 
 Objective
 The objective was to build a to-do app that is both beautiful and highly functional, incorporating features found in modern productivity tools. 
